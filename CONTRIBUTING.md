@@ -295,7 +295,7 @@ Here's a quick overview of some of the new yarn-related files in this repo:
 | File             | Description                                                          |
 | :--------------- | :------------------------------------------------------------------- |
 | `.yarnrc.yml`    | Yarn's configuration file                                            |
-| `.yarn/plugins`  | Where installed [plugins](https://yarnpkg.com/features/plugins) live |
+| `.yarn/plugins`  | Where installed [plugins](https://yarnpkg.com/features/extensibility) live |
 | `.yarn/releases` | The `yarn v3` binaries themselves                                    |
 
 #### Advanced Cases
